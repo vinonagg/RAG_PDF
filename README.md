@@ -1,54 +1,59 @@
-# 📄 RAG PDF Chat using LangChain & Streamlit
+# Enterprise RAG PDF Chat
 
-A Retrieval-Augmented Generation (RAG) application that allows users to upload a PDF, generate embeddings using OpenAI, store them in a FAISS vector database, and ask questions grounded in the uploaded document.
+## Executive summary
 
-## Features
+A focused **Retrieval-Augmented Generation (RAG)** application demonstrating document-grounded question answering with Python, LangChain, OpenAI embeddings, FAISS and Streamlit.
 
-- Upload PDF documents
-- Automatic text extraction
-- Chunking with RecursiveCharacterTextSplitter
-- OpenAI `text-embedding-3-small` embeddings
-- FAISS vector database
-- Semantic search
-- GPT-powered question answering
-- Displays retrieved source chunks
+## Architecture
 
-## Tech Stack
+```text
+PDF
+ ↓
+Text Extraction
+ ↓
+Chunking
+ ↓
+OpenAI Embeddings
+ ↓
+FAISS Vector Store
+ ↓
+Semantic Retrieval
+ ↓
+LLM Response
+ ↓
+Retrieved Source Context
+```
 
-- Python
-- Streamlit
-- LangChain
-- OpenAI
-- FAISS
-- PyPDF
+## Capabilities
 
-## Installation
+- PDF ingestion
+- Recursive text chunking
+- `text-embedding-3-small` embeddings
+- FAISS vector search
+- Grounded question answering
+- Retrieved-context display
+- Streamlit interface
+
+## Enterprise relevance
+
+This project demonstrates the core retrieval layer behind knowledge assistants. An enterprise implementation would extend it with access controls, document-level permissions, citation validation, evaluation datasets, retrieval metrics, observability and model/version governance.
+
+## Run locally
 
 ```bash
-git clone https://github.com/<your-username>/RAG-PDF-Chat.git
-cd RAG-PDF-Chat
-
 python -m venv venv
 source venv/bin/activate
-
 pip install -r requirements.txt
 ```
 
-Create a `.env` file:
-
-```text
-OPENAI_API_KEY=your_api_key_here
-```
-
-Run:
+Create `.env` with your own OpenAI API key, then:
 
 ```bash
 streamlit run RAG_PDF.py
 ```
 
-## Demo
+Never commit API keys or `.env` files.
 
-1. Upload a PDF.
-2. Wait for indexing.
-3. Ask questions.
-4. View the generated answer and retrieved document chunks.
+## Portfolio positioning
+
+> **A practical RAG foundation for building document-grounded enterprise knowledge assistants.**
